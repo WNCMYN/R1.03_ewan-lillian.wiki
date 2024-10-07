@@ -1,6 +1,7 @@
 = Chameau =
 Le chameau et le dromadaire constituent le genre ''Camelus'' ce sont des mammifères vivant essentiellement en Asie centrale, en Afrique du Nord, au Moyen-Orient et en Australie. 
+[[https://www.aquaportail.com/aquabdd/phones/camelus-bactrianus.webp|thumb|chameau de profil]]
 == Ethymologie ==
-Le nom latin du chameau est ''Camelus'' emprunté au grec ''kamelos'' et peut être lié au mot arabe ''Jamala'' qui signifie porter.
+Le nom latin du chameau est [https://www.etymonline.com/search?q=camel ''Camelus''] emprunté au grec ''kamelos'' et peut être lié au mot arabe ''Jamala'' qui signifie porter.
 == Caractéristiques ==
 Les chameaux vivent entre 60 et 70 ansLes chameaux et les dromadaires sont capables de survivre sans boire pendant plusieurs mois d’affilée. Leur température interne peut varier entre 34 et 42 degrés.
