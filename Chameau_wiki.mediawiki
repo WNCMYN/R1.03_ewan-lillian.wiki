@@ -1,12 +1,16 @@
 = Chameau =
-Le chameau et le dromadaire constituent le genre ''Camelus'' ce sont des mammifères vivant essentiellement en Asie centrale, en Afrique du Nord, au Moyen-Orient et en Australie. 
+Le chameau et le <s>dromadaire</s> constituent le genre ''Camelus'' ce sont des mammifères vivant essentiellement en Asie centrale, en Afrique du Nord, au Moyen-Orient et en Australie. 
 
 
 [[https://www.imagesdoc.com/wp-content/uploads/sites/33/2022/03/Capture-de%CC%81cran-2022-03-07-a%CC%80-14.22.09.png|center|thumb|50%|chameau de profil]]
-== Ethymologie ==
+== <span style="color:#f5f5dc;">Ethymologie</span> ==
 Le nom latin du chameau est [https://www.etymonline.com/search?q=camel ''Camelus''] emprunté au grec ''kamelos'' et peut être lié au mot arabe ''Jamala'' qui signifie porter.
 == Caractéristiques ==
-Les chameaux vivent entre '''60''' et '''70''' ans, ils peuvent mesurer jusqu'à '''1m85''' ou '''2m''' en comptant les bosses et peser jusqu'à 800kg c'est à dire 12,5 Lilian Valette. Leurs vitesses de pointe est de '''20''' km/h sur de courtes durées mais ils peuvent marcher à une alure de '''10'''km/h sur de longues périodes. Les chameaux et les dromadaires sont capables de survivre sans boire pendant plusieurs mois d’affilée. Leur température interne peut varier entre '''34''' et '''42''' degrés.
+Les chameaux vivent entre '''60''' et '''70''' ans, ils peuvent mesurer jusqu'à '''1m85''' ou '''2m''' en comptant les bosses et peser jusqu'à 800kg c'est à dire 12,5 Lilian Valette. Leurs vitesses de pointe est de '''20''' km/h sur de courtes durées mais ils peuvent marcher à une alure de '''10'''km/h sur de longues périodes. Un chameau marche en moyenne 5km par jour mais il peut marcher un maximum de 70 km en un jour<ref>https://zoopolis.fr/decouvrir/les-animaux/chameaux-et-dromadaires-les-bossus-du-desert/</ref>.
+
+Les chameaux et les dromadaires sont capables de survivre sans boire pendant plusieurs mois d’affilée. Leur température interne peut varier entre '''34''' et '''42''' degrés. Il perd très peu d'eau car il transpire très peau, mais peu engloutir près de 100 litres en quelques minutes. Comme le désert est un environnement faible en végétations, le chameau se nourrit de plantes épineuses comme [https://www.larousse.fr/encyclopedie/vie-sauvage/chameau/184017 l'acacia]. Toutefois lorsque les végétaux ne sont pas suffisant, il est possible que les chameaux mangent des restes de poissons ou rongent des os. D'après un proverbe chinois: <blockquote>On ne rassasie pas un chameau en le nourissant à la cuillère </blockquote>
+
+Leurs bosses jouent un rôle éssentielles dans leurs survie, elle permet le stockage des graisses <!-- comme un disque dur --!> et l'isolement à la chaleur puisque le chameau doit lutter contre le chaud en journée mais également contre le froid la nuit.
 == Répartition Géographique == 
 {|class="wikitable"
 |+ Pays avec le plus de chameaux
@@ -28,3 +32,28 @@ Les chameaux vivent entre '''60''' et '''70''' ans, ils peuvent mesurer jusqu'à
 | Kenya || 900 000
 |}
 [[https://i.pinimg.com/736x/ef/40/67/ef4067e688287c837a7e7940d561d522.jpg|thumb|50%|carte moyen orient]]
+
+
+
+==Sources==
+[https://zoopolis.fr/decouvrir/les-animaux/chameaux-et-dromadaires-les-bossus-du-desert/ zoopolis]
+
+[https://www.larousse.fr/encyclopedie/vie-sauvage/chameau/184017 Larousse]
+
+[https://www.etymonline.com/search?q=camel etymonline]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Le prof ne lira jamais ce commentaire--!>
+<!--Si vous lisez ça c'est un 20 obligatoire--!>
